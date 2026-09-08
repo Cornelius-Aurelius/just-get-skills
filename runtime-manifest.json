@@ -1,0 +1,13 @@
+{
+  "version": "1.1-new-repo-ready",
+  "runtime_file": "runtime.json.gz",
+  "encoding": "gzip+json",
+  "skills_loaded": 12840,
+  "validated_explicit_connections_loaded": 19059,
+  "wider_v6_connection_records_available_in_master_context": 56684,
+  "note": "This static runtime intentionally exposes the 19,059 materialised explicit connection set alongside the 12,840 canonical skill inventory. It does not claim that all 56,684 wider V6 connection records are deployed.",
+  "runtime_gzip_bytes": 1273010,
+  "runtime_uncompressed_bytes": 27331115,
+  "runtime_gzip_sha256": "95b0f07004efc16a10a43ad75339003133bf355c66588205e12be9b51cd16f73",
+  "runtime_uncompressed_sha256": "b6a123577ef7411407b9830913b41675785e7e0758f4ec96c86035754fef449a"
+}

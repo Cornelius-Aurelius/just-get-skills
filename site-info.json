@@ -1,0 +1,20 @@
+{
+  "name": "Just Get Skills",
+  "alternate_name": "JGS",
+  "canonical_url": "https://skills.corneliusaurelius.com/",
+  "creator": {
+    "name": "Cornelius Aurelius",
+    "url": "https://corneliusaurelius.com/"
+  },
+  "related": {
+    "free_ebook": "https://just-get-skills.corneliusaurelius.com/"
+  },
+  "definition": "A Skill-Link is a specific reusable skill, process or ability from something you already know that can help you learn or perform something new.",
+  "runtime": {
+    "version": "1.1",
+    "canonical_skills": 12840,
+    "materialised_explicit_skill_links": 19059
+  },
+  "evidence_note": "Mapped relationships and mechanism overlaps are not guarantees of successful transfer; ranking scores are retrieval/order signals, not probabilities.",
+  "language": "en-GB"
+}
